@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Формула 1 — Главная</title>
+  <style>
+    <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Формула 1 — Главная</title>
+  <style>
+    * { box-sizing: border-box; scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #041936, #0b274f);
+      color: #e6e9f0;
+    }
+   
+  </style>
+</head>
+<style>
+    * { box-sizing: border-box; scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #041936, #0b274f);
+      color: #e6e9f0;
+    }
+    header {
+      background: linear-gradient(90deg, #001a66, #0044cc);
+      color: white;
+      text-align: center;
+      padding: 35px 15px;
+      box-shadow: 0 4px 8px rgba(0, 0, 80, 0.6);
+    }
+    nav {
+      background: rgba(0, 0, 60, 0.9);
+      text-align: center;
+      padding: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 6px rgba(0, 0, 100, 0.6);
+    }
+    nav a {
+      color: #cbd8ff;
+      margin: 0 18px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav a:hover { color: #66a3ff; text-shadow: 0 0 8px #66a3ff; }
+    main {
+      padding: 25px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #66a3ff;
+      border-bottom: 2px solid #66a3ff;
+      padding-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-top: 40px;
+    }
+    .card {
+      background: rgba(10, 20, 50, 0.9);
+      border-radius: 12px;
+      padding: 20px;
+      margin: 20px 0;
+      box-shadow: 0 4px 15px rgba(0, 0, 80, 0.4);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(80, 120, 255, 0.5);
+    }
+    .btn {
+      background: #0044cc;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #66a3ff;
+      box-shadow: 0 0 10px #66a3ff;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-top: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 60, 0.6);
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #001133;
+      color: #9fb8ff;
+      font-size: 0.9em;
+      margin-top: 50px;
+      box-shadow: 0 -2px 6px rgba(0, 0, 100, 0.5);
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Формула 1</h1>
+    <p>Трассы, команды и пилоты</p>
+  </header>
+
+  <nav>
+    <a href="#tracks">Трассы</a>
+    <a href="#teams">Команды</a>
+    <a href="#drivers">Пилоты</a>
+  </nav>
+
+  <main>
+    <h2>Поиск F1 (Пилоты / Команды / Трассы)</h2>
+
+<input type="text" id="f1Search" placeholder="Введите пилота, команду или трассу..."
+       style="width:100%; padding:12px; border-radius:8px; border:none; margin-top:10px; font-size:16px;">
+
+<div id="f1Result" class="card" style="display:none; margin-top:20px; padding:18px; border-radius:12px; background:#111; color:white;"></div>
+
+
+    <section id="tracks">
+      <h2>Известные трассы</h2>
+      <div class="card">
+        <h3>Монца (Италия)</h3>
+        <p>Трасса «Монца» (итал. Autodromo Nazionale di Monza) — гоночная трасса возле города Монца в Италии, к северу от Милана. Также известна как «Храм скорости» из-за длинных прямых и скоростных поворотов.Быстрая трасса с длинными прямыми, где важна максимальная скорость и аэродинамика болида.</p>
+        <img src="https://avatars.mds.yandex.net/i?id=6728276740188d4cb9a4bb5860edd3734970ee24-10766029-images-thumbs&n=13" alt="Монца" />
+      </div>
+
+      <div class="card">
+        <h3>Монако (Монте-Карло)</h3>
+        <p>Узкая городская трасса, где важна точность и концентрация. Ошибки не прощаются.Трасса Монте-Карло (англ. Circuit de Monaco) — городской автодром в одноимённом районе Княжества Монако. Проложена по улицам города, которые перекрываются на время проведения соревнований.
+
+Протяжённость: 3,337 км.
+
+Количество поворотов: 19.</p>
+        <img src="https://avatars.mds.yandex.net/i?id=b32451108e0e38431ad159cea5bdf55781e32ab1-3566335-images-thumbs&n=13" alt="Монако" />
+      </div>
+
+      <div style="text-align:center; margin-top:25px;">
+        <a href="tracks.html" class="btn">Дополнительные трассы</a>
+      </div>
+    </section>
+
+    <section id="teams">
+      <h2>Основные команды</h2>
+      <div class="card">
+        <h3>Mercedes-AMG Petronas</h3>
+        <p>Доминировала в 2014–2020 годах. Льюис Хэмильтон — один из самых успешных пилотов команды.Mercedes (полное название Mercedes AMG Petronas Motorsport) — немецкая команда-автопроизводитель, принимающая участие в Гран-при «Формулы-1» начиная с 2010 года. 
+
+Mercedes — восьмикратный обладатель Кубка конструкторов: 2014, 2015, 2016, 2017, 2018, 2019, 2020 и 2021 годов.</p>
+        <img src="https://avatars.mds.yandex.net/i?id=40bea2f2c165c67f8633ce3f53ff6de4190c2a4c-5595218-images-thumbs&n=13" alt="Mercedes" />
+      </div>
+      <div class="card">
+  <h3>Red Bull Racing</h3>
+  <p>Одна из самых успешных современных команд Формулы-1. Известна своими инновациями и сильной аэродинамикой. 
+    Red Bull Racing (официально — Oracle Red Bull Racing) — команда в «Формуле-1», принадлежащая австрийской компании по производству энергетических напитков Red Bull.
+
+База: Милтон-Кинс, Великобритания, но команда выступает под австрийской лицензией.</p>
+  <img src="https://avatars.mds.yandex.net/i?id=ecfab81ec4d165279dbfaaee7c86f2714df18838-3892269-images-thumbs&n=13" alt="Red Bull Racing" />
+</div>
+<div class="card">
+  <h3>Scuderia Ferrari</h3>
+  <p>Легендарная итальянская команда — самая старая и титулованная в истории Формулы-1. 
+     Отличается традиционным красным цветом и страстью к скорости.«Скудерия Феррари» (итал. Scuderia Ferrari) — итальянская автогоночная команда, представляющая собой подразделение автомобильной компании «Феррари», занимающееся гонками. 
+
+</p>
+  <img src="https://avatars.mds.yandex.net/i?id=2d6d41b985a5b2ac270098e4ca26979c1c1393cc-5661753-images-thumbs&n=13" alt="Ferrari" />
+</div>
+
+    </section>
+
+    <section id="drivers">
+      <h2>Известные пилоты</h2>
+      <div class="card">
+        <h3>Льюис Хэмильтон</h3>
+        <p>Сэр Льюис Карл Дэвидсон Хэмилтон MBE (англ. Sir Lewis Carl Davidson Hamilton,  Великобритания) — британский автогонщик команды «Феррари». Семикратный чемпион мира.
+
+ В 2020 году он также повторил рекорд Михаэля Шумахера, выиграв 7 чемпионских титулов.Семикратный чемпион мира. </p>
+        <img src="https://media.zenfs.com/en/aol_the_independent_us_877/23bc3f3d6f4c9e93dc4e333d64e64e77" alt="Хэмильтон" />
+      </div>
+      <div class="card">
+  <h3>Макс Ферстаппен</h3>
+  <p>Макс Эмилиан Ферстаппен (нид. Max Emilian Verstappen[комм. 1]; род. 30 сентября 1997, Хасселт, Бельгия) — нидерландский автогонщик. Пилот команды «Ред Булл Рейсинг» Формулы-1. Четырехкратный чемпион мира в классе «Формула-1» (2021, 2022, 2023, 2024). Пилот Red Bull Racing. Многократный чемпион мира (2021–2024), известен своим агрессивным стилем, скоростью и стабильностью.</p>
+  <img src="https://static.independent.co.uk/2025/11/30/17/15/GettyImages-2249207901.jpg?width=1200&height=800&crop=1200:800" alt="Макс Ферстаппен" />
+</div>
+<div class="card">
+  <h3>Шарль Леклер</h3>
+  <p>Шарль Марк Эрве Персиваль Леклер (фр. Charles Marc Hervé Perceval Leclerc;) — автогонщик из Монако, участник чемпионатов мира Формулы-1, пилот команды «Феррари», вице-чемпион сезона 2022 года.Пилот Scuderia Ferrari. Один из самых талантливых молодых гонщиков Формулы-1, известен своей скоростью и чистым стилем пилотирования.</p>
+  <img src="https://avatars.mds.yandex.net/i?id=207e92b5cb65b9b33d1a6ce1f89c0fa723ecd846-5537820-images-thumbs&n=13" alt="Шарль Леклер" />
+</div>
+<div class="card">
+<h3>Об авторе</h3>
+  <p>Хайрулла Батырхан Тулегенұлы студент 2-го курса. Сделал данный сайт что бы повысить свои навыки по предмету Введение в Web программирование. Контактный телефон +7-705-512-35-31</p>
+</div>    
+</section>
+<section id="favorite">
+  <h2>Ваш любимый пилот?</h2>
+  <div class="card">
+    <form action="https://example.com/submit" method="post">
+      <label for="pilot">Выберите пилота:</label><br><br>
+      <select id="pilot" name="pilot" required>
+        <option value="">-- Выберите --</option>
+        <option value="leclerc">Шарль Леклер</option>
+        <option value="verstappen">Макс Ферстаппен</option>
+        <option value="hamilton">Льюис Хэмильтон</option>
+        <option value="norris">Ландо Норрис</option>
+        <option value="alonso">Фернандо Алонсо</option>
+      </select>
+      <br><br>
+      <label for="reason">Почему он ваш любимец?</label><br>
+      <textarea id="reason" name="reason" rows="4" cols="40" placeholder="Ваш ответ..." required></textarea>
+      <br><br>
+      <button type="submit" class="btn">Отправить</button>
+    </form>
+  </div>
+</section>
+  
+</main>
+
+  <footer>
+    © 2025 Формула 1 — Учебный проект
+  </footer>
+<script>
+  const f1Data = [
+    // Пилоты
+    {
+      keys: ["хэмильтон","hamilton"],
+      title: "Льюис Хэмильтон",
+      type: "Пилот",
+      team: "Mercedes",
+      info: "Сэр Льюис Хэмильтон — семикратный чемпион мира Формулы-1, рекордсмен по поул-позициям и победам.",
+      img: "https://media.zenfs.com/en/aol_the_independent_us_877/23bc3f3d6f4c9e93dc4e333d64e64e77"
+    },
+    {
+      keys: ["ферстаппен","verstappen"],
+      title: "Макс Ферстаппен",
+      type: "Пилот",
+      team: "Red Bull Racing",
+      info: "Макс Ферстаппен — один из самых доминирующих пилотов современности, многократный чемпион мира.",
+      img: "https://static.independent.co.uk/2025/11/30/17/15/GettyImages-2249207901.jpg?width=1200&height=800&crop=1200:800"
+    },
+    {
+      keys: ["леклер","leclerc"],
+      title: "Шарль Леклер",
+      type: "Пилот",
+      team: "Ferrari",
+      info: "Шарль Леклер — молодой талант Формулы-1, победитель множества квалификаций и гонок.",
+      img: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Charles_Leclerc_2019.jpg"
+    },
+
+    // Команды
+    {
+      keys: ["феррари","ferrari"],
+      title: "Scuderia Ferrari",
+      type: "Команда",
+      info: "Ferrari — самая старая и легендарная команда Формулы-1. Основана в 1950 году.",
+      champions: "16 кубков конструкторов, 15 титулов пилотов.",
+      img: "https://upload.wikimedia.org/wikipedia/commons/d/d8/Scuderia_Ferrari_Logo.svg"
+    },
+    {
+      keys: ["мерседес","mercedes"],
+      title: "Mercedes AMG Petronas",
+      type: "Команда",
+      info: "Mercedes — доминировала эпоху гибридных двигателей с 2014 по 2021 год.",
+      champions: "8 кубков конструкторов подряд.",
+      img: "https://upload.wikimedia.org/wikipedia/commons/9/90/Mercedes-AMG_F1_logo.svg"
+    },
+    {
+      keys: ["ред булл","red bull"],
+      title: "Red Bull Racing",
+      type: "Команда",
+      info: "Red Bull — ультрабыстрая команда, построившая доминацию вместе с Ферстаппеном.",
+      champions: "6 кубков конструкторов.",
+      img: "https://upload.wikimedia.org/wikipedia/en/0/05/Red_Bull_Racing_logo.svg"
+    },
+
+    // Трассы
+    {
+      keys: ["монца","monza"],
+      title: "Autodromo Nazionale Monza",
+      type: "Трасса",
+      info: "Монца — храм скорости. Самая быстрая трасса Формулы-1.",
+      country: "Италия",
+      length: "5.79 км",
+      img: "https://upload.wikimedia.org/wikipedia/commons/6/64/Monza_circuit_map.svg"
+    },
+    {
+      keys: ["spa"],
+      title: "Circuit de Spa-Francorchamps",
+      type: "Трасса",
+      info: "Спа — одна из самых легендарных трасс. Поворот Eau Rouge — культовый.",
+      country: "Бельгия",
+      length: "7.00 км",
+      img: "https://upload.wikimedia.org/wikipedia/commons/8/87/Spa-Francorchamps_circuit_map.svg"
+    }
+  ];
+
+  const input = document.getElementById("f1Search");
+  const resultBox = document.getElementById("f1Result");
+
+  function findItem(query) {
+    query = query.toLowerCase().trim();
+    return f1Data.find(item => item.keys.includes(query));
+  }
+
+  function showResult(item) {
+    if (!item) {
+      resultBox.style.display = "block";
+      resultBox.innerHTML = `<p>Ничего не найдено 😢</p>`;
+      return;
+    }
+
+    resultBox.style.display = "block";
+    resultBox.innerHTML = `
+      <h2>${item.title}</h2>
+      <p><strong>Тип:</strong> ${item.type}</p>
+      ${item.team ? `<p><strong>Команда:</strong> ${item.team}</p>` : ""}
+      ${item.country ? `<p><strong>Страна:</strong> ${item.country}</p>` : ""}
+      ${item.length ? `<p><strong>Длина трассы:</strong> ${item.length}</p>` : ""}
+      ${item.champions ? `<p><strong>Титулы:</strong> ${item.champions}</p>` : ""}
+      <p style="margin-top:10px;">${item.info}</p>
+      <img src="${item.img}" style="width:100%; border-radius:12px; margin-top:15px;">
+    `;
+  }
+
+  input.addEventListener("keydown", function(e) {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      const item = findItem(input.value);
+      showResult(item);
+    }
+  });
+</script>
+
+</body>
+</html>
+
+
